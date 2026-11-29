@@ -21,18 +21,12 @@
 凤凰资讯,http://ccav.zone.id/php/fh.php?id=1
 凤凰中文,http://ccav.zone.id/php/fh.php?id=2
 凤凰香港,http://ccav.zone.id/php/fh.php?id=3
+凤凰资讯,http://31.43.191.125:8080/restream/restream/34641
 凤凰中文,http://156.238.224.170:7001/fhx.php?id=cn
-凤凰中文,http://btv.familyds.com:14258/rtp/239.254.201.2:5226$河北电信
-凤凰资讯,http://btv.familyds.com:14258/rtp/239.254.201.3:5227$河北电信
-凤凰中文,http://27.188.104.15:9009/rtp/239.254.201.2:5226$河北电信
-凤凰中文,http://27.188.104.15:9009/rtp/239.254.201.3:5227$河北电信
 凤凰中文,http://jyb7928.host:8066/udp/239.1.1.126:8126/?fcc=10.56.17.68:8027&fcc-type=huawei
 凤凰资讯,http://jyb7928.host:8066/udp/239.1.1.127:8127
-凤凰中文,http://xs12dp121403.vicp.fun:9999/rtp/239.253.93.82:6248
-凤凰资讯,http://xs12dp121403.vicp.fun:9999/rtp/239.253.93.83:6249
-凤凰中文,http://120.48.231.201:58823/hls/47/index.m3u8$北京中移铁通
-凤凰资讯,http://120.48.231.201:58823/hls/48/index.m3u8$北京中移铁通
-凤凰中文,https://tv.ygo233.top/fengshows-chinese.flv?live=1
+凤凰中文,http://221.7.175.154:8445/tsfile/live/1021_1.m3u8?key=txiptv&playlive=1&authid=0$广西联通
+凤凰资讯,http://221.7.175.154:8445/tsfile/live/1020_1.m3u8?key=txiptv&playlive=1&authid=0$广西联通
 凤凰中文,http://woc.iiiya.cn:18888/rtp/239.61.2.184:9092$福建电信
 凤凰资讯,http://woc.iiiya.cn:18888/rtp/239.61.2.183:9086$福建电信
 凤凰中文,http://e3.woc.iiiya.cn:18888/rtp/239.61.2.184:9092$福建电信
@@ -49,6 +43,7 @@
 凤凰中文,http://xmzj.f3322.net:8188/udp/239.94.2.52:5140$四川电信
 凤凰资讯,http://xmzj.f3322.net:8188/rtp/239.94.2.49:5140$四川电信
 凤凰中文,http://yaofuming.top:8188/rtp/239.94.2.52:5140$四川电信
+凤凰资讯,http://yaofuming.top:8188/udp/239.94.2.49:5140$四川电信
 凤凰中文,http://nas.minmiu.cn:18888/rtp/239.94.2.52:5140$四川电信
 凤凰中文,http://www.893224162.xyz:8188/udp/239.94.2.51:5140$四川电信
 凤凰中文,http://www.893224162.xyz:8188/udp/239.94.2.52:5140$四川电信
@@ -63,8 +58,6 @@
 凤凰中文,http://tiger81.i234.me:8888/rtp/239.111.205.78:5140$陕西电信
 凤凰资讯,http://tiger81.i234.me:8888/rtp/239.111.205.82:5140$陕西电信
 凤凰资讯,http://183.236.161.115:8960/live1171.m3u8
-凤凰中文,http://www.893224162.xyz:8188/udp/239.94.2.52:5140
-凤凰资讯,http://www.893224162.xyz:8188/rtp/239.94.2.49:5140
 凤凰中文,http://www.gaochao.host:4022/rtp/239.69.2.20:11274$湖北电信
 凤凰资讯,http://www.gaochao.host:4022/rtp/239.69.2.19:11268$湖北电信
 凤凰中文,http://hzzzz530.com:4022/rtp/239.69.2.20:11274$湖北电信
@@ -88,10 +81,8 @@
 凤凰资讯,http://jyb7928.host:8066/udp/239.1.1.127:8127$山西电信
 凤凰中文,http://120.238.84.45:9901/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0$广东移动酒店
 凤凰中文,http://120.198.86.186:9901/tsfile/live/1037_1.m3u8?key=txiptv&playlive=1&authid=0$广东移动酒店
-凤凰中文,http://120.198.84.146:9901/tsfile/live/1053_1.m3u8$广东移动酒店
 凤凰中文,http://120.237.39.10:9901/tsfile/live/1037_1.m3u8?key=txiptv&playlive=1&down=1$广东移动酒店
 凤凰资讯,http://120.237.39.10:9901/tsfile/live/1036_1.m3u8?key=txiptv&playlive=1&down=1$广东移动酒店
-凤凰中文,http://219.145.93.74:10000/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0$陕西电信酒店
 翡翠台,https://cdn3.indevs.in/stream/tvb/fct/
 翡翠台,http://gd.109926.xyz:9901/tsfile/live/1079_1.m3u8?key=txiptv&playlive=1&authid=0
 翡翠台,http://120.198.103.68:9901/tsfile/live/1007_1.m3u8
@@ -101,13 +92,9 @@
 无线新闻,http://mtayeh.ottb.xyz/live/774710333494/659822672281/58596.m3u8
 无线新闻,http://erp.giihgtidg.com:8080/live/wxxw01.m3u8
 
-凤凰电影,http://120.48.231.201:58823/hls/50/index.m3u8$北京中移铁通
-凤凰电影,http://xs12dp121403.vicp.fun:9999/rtp/239.253.93.81:6247
-凤凰电影,http://btv.familyds.com:14258/rtp/239.254.201.1:5214$河北电信
-凤凰电影,http://27.188.104.15:9009/rtp/239.254.201.1:5214$河北电信
 凤凰电影,http://111.226.232.28:10010/rtp/239.254.201.1:5214$河北电信
 凤凰电影,http://106.8.17.2:14258/rtp/239.254.201.1:5214$河北电信
-凤凰电影,http://122.224.58.42:85/tsfile/live/1022_1.m3u8?key=txiptv&playlive=1&authid=0$浙江电信
+凤凰电影,http://221.7.175.154:8445/tsfile/live/1022_1.m3u8?key=txiptv&playlive=1&authid=0$广西联通
 
 重庆频道,#genre#
 重庆卫视,http://A/ku9/js/migu.js?id=738910914
@@ -128,14 +115,10 @@
 重庆卫视,http://47.99.244.216:3333/738910914
 重庆卫视,http://8.137.121.66:20241/738910914
 重庆卫视,http://39.105.81.149:10003/u/tF2hiBZeumHH7FeUVchHUaLW/relay/ysp-cqws.m3u8
-重庆卫视,http://www.sjwyp.com:4022/rtp/239.254.200.203:6323
 重庆卫视,http://38.75.136.137:98/gslb/dsdqpub/cqwshd.m3u8?auth=testpub
 重庆卫视,http://A/ku9/py/酷9央视频.py?id=cqws
-重庆卫视,http://wddpmpc.sosos.run:4022/rtp/239.109.205.30:8168$陕西电信
 重庆卫视,http://sphinger.f3322.net:11012/rtp/239.3.1.122:8160$北京组播
-重庆卫视,http://renpcboy.3322.org:8012/udp/239.3.1.122:8160$北京组播
 重庆卫视,http://www.221111.best:8012/rtp/239.3.1.122:8160$北京组播
-重庆卫视,http://112.19.88.97:8899/rtp/239.11.0.116:5140
 重庆卫视,http://218.13.139.26:9901/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0
 重庆卫视,http://204.12.221.218:8181/3m1080p/cqws.m3u8
 重庆卫视,https://hls.9kds.com/20260909/cqws.m3u8
@@ -147,7 +130,6 @@
 重庆卫视,http://122.224.58.42:85/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0
 重庆卫视,http://110.40.170.5:8890/diai/live_iptv.php?id=36&token=fsfcd32fdtfk
 重庆卫视,http://tv.zhangzp.top:4022/udp/239.125.2.102:4130 
-重庆卫视,http://111.8.242.142:9999/tsfile/live/1071_1.m3u8?key=txiptv&playlive=1&authid=0
 重庆卫视,http://ruiheng.hongruida.work:9901/tsfile/live/0142_1.m3u8?key=txiptv&playlive=0&authid=0
 重庆卫视,http://k.061899.xyz/k.php?id=cqws
 重庆卫视,http://hzzzz530.com:4022/rtp/239.69.1.149:10530
@@ -156,10 +138,6 @@
 重庆卫视,http://gaoyitv.6600.org:9901/tsfile/live/faacts/0142_2.m3u8?key=txiptv&playlive=0&authid=0
 重庆卫视,http://112.99.195.122:65000/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0
 重庆卫视,http://120.40.39.246:352/newlive/live/hls/36/live.m3u8
-重庆卫视,http://hxwangcong.x3322.net:26000/rtp/239.109.205.30:8168
-重庆卫视,http://wangfei.uno:9999/rtp/225.1.2.75:11590
-重庆卫视,http://home.pinkfloyd.cn:5000/rtp/238.1.78.31:6176
-重庆卫视,http://36.35.109.8:8000/hls/32/index.m3u8
 重庆卫视,http://old.20190319.xyz:18888/rtp/238.125.1.14:5140
 重庆卫视,http://home.scanflove.com:7788/rtp/235.254.197.103:7980
 重庆卫视,http://home.scanflove.com:7788/rtp/235.254.197.237:7980
@@ -179,7 +157,6 @@
 重庆影视,http://www.745612.xyz:7788/rtp/235.254.198.180:7980
 重庆影视,http://www.745612.xyz:7788/rtp/235.254.197.105:7980
 重庆影视,http://dyzy.pub:8003/rtp/235.254.196.209:1108
-重庆影视,http://home.660888.xyz:4000/udp/225.0.4.192:7980
 重庆影视,http://www.msen.site:8000/rtp/235.254.196.209:1108
 重庆影视,http://www.smilehome.top:4022/rtp/225.0.4.62:7980
 重庆影视,http://home.scanflove.com:7788/rtp/235.254.197.105:7980
@@ -212,7 +189,6 @@
 重庆红岩文化,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cqss
 重庆红岩文化,http://hook.msen.site:8000/rtp/235.254.196.211:1116
 重庆红岩文化,http://www.745612.xyz:7788/udp/235.254.197.107:7980
-重庆红岩文化,http://www.msen.site:8000/udp/225.0.4.69:7980
 重庆红岩文化,http://38.75.136.137:98/gslb/dsdqpub/cqss.m3u8?auth=testpub
 重庆红岩文化,http://home.scanflove.com:7788/rtp/235.254.197.107:7980
 
@@ -249,13 +225,11 @@
 重庆少儿,http://17782331118.top:8188/rtp/235.254.199.166:7980
 重庆少儿,http://17782331118.top:8188/rtp/235.254.196.214:1128
 重庆少儿,http://home.scanflove.com:7788/rtp/235.254.197.110:7980
-重庆少儿,http://106.80.125.49:7788/rtp/235.254.196.214:1128
 重庆少儿,http://38.75.136.137:98/gslb/dsdqpub/cqse.m3u8?auth=testpub
 
 重庆汽摩,http://17782331118.top:8188/rtp/235.254.198.169:7980
 重庆汽摩,http://17782331118.top:8188/rtp/235.254.199.169:7980
-重庆汽摩,http://106.80.125.49:7788/rtp/235.254.196.221:1156
-重庆汽摩,http://iptv.yzzdxc.cn:16666/rtp/239.37.0.090:5540
+重庆汽摩,http://dyzy.pub:8003/rtp/235.254.196.221:1156
 重庆汽摩,http://120.76.248.139/live/bfgd/4200000168.m3u8
 重庆汽摩,http://38.75.136.137:98/gslb/dsdqpub/cqqm.m3u8?auth=testpub
 
@@ -302,44 +276,6 @@ CHC家庭影院,http://A/ku9/js/migu.js?id=644368373
 重庆卫视,http://A/ku9/js/migu.js?id=738910914
 三沙卫视,http://A/ku9/js/migu.js?id=961023778
 黑龙江卫视,http://A/ku9/js/migu.js?id=738906901
-CCTV1,http://120.48.231.201:58823/hls/1/index.m3u8
-CCTV2,http://120.48.231.201:58823/hls/2/index.m3u8
-CCTV3,http://120.48.231.201:58823/hls/3/index.m3u8
-CCTV4,http://120.48.231.201:58823/hls/4/index.m3u8
-CCTV5,http://120.48.231.201:58823/hls/5/index.m3u8
-CCTV6,http://120.48.231.201:58823/hls/6/index.m3u8
-CCTV7,http://120.48.231.201:58823/hls/7/index.m3u8
-CCTV8,http://120.48.231.201:58823/hls/8/index.m3u8
-CCTV9,http://120.48.231.201:58823/hls/9/index.m3u8
-CCTV10,http://120.48.231.201:58823/hls/10/index.m3u8
-CCTV11,http://120.48.231.201:58823/hls/11/index.m3u8
-CCTV12,http://120.48.231.201:58823/hls/12/index.m3u8
-CCTV13,http://120.48.231.201:58823/hls/13/index.m3u8
-CCTV14儿,http://120.48.231.201:58823/hls/14/index.m3u8
-CCTV15,http://120.48.231.201:58823/hls/15/index.m3u8
-KAKU少儿,http://120.48.231.201:58823/hls/24/index.m3u8
-云南卫视,http://120.48.231.201:58823/hls/25/index.m3u8
-宁夏卫视,http://120.48.231.201:58823/hls/26/index.m3u8
-广东卫视,http://120.48.231.201:58823/hls/27/index.m3u8
-安徽卫视,http://120.48.231.201:58823/hls/28/index.m3u8
-广西卫视,http://120.48.231.201:58823/hls/29/index.m3u8
-浙江卫视,http://120.48.231.201:58823/hls/30/index.m3u8
-重庆卫视,http://120.48.231.201:58823/hls/31/index.m3u8
-吉林卫视,http://120.48.231.201:58823/hls/32/index.m3u8
-山东卫视,http://120.48.231.201:58823/hls/33/index.m3u8
-黑龙江卫视,http://120.48.231.201:58823/hls/34/index.m3u8
-福建东南卫视,http://120.48.231.201:58823/hls/35/index.m3u8
-上海东方卫视,http://120.48.231.201:58823/hls/36/index.m3u8
-江苏卫视,http://120.48.231.201:58823/hls/37/index.m3u8
-河北卫视,http://120.48.231.201:58823/hls/38/index.m3u8
-山西卫视,http://120.48.231.201:58823/hls/39/index.m3u8
-天津卫视,http://120.48.231.201:58823/hls/40/index.m3u8
-江西卫视,http://120.48.231.201:58823/hls/41/index.m3u8
-河南卫视,http://120.48.231.201:58823/hls/42/index.m3u8
-辽宁卫视,http://120.48.231.201:58823/hls/43/index.m3u8
-河南卫视,http://120.48.231.201:58823/hls/44/index.m3u8
-四川卫视,http://120.48.231.201:58823/hls/45/index.m3u8
-湖北卫视,http://120.48.231.201:58823/hls/46/index.m3u8
 CCTV1,http://gfr.x3322.net:9901/tsfile/live/1000_1.m3u8
 CCTV2,http://gfr.x3322.net:9901/tsfile/live/1001_1.m3u8
 CCTV3,http://gfr.x3322.net:9901/tsfile/live/1002_1.m3u8
