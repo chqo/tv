@@ -21,7 +21,6 @@
 凤凰资讯,http://ccav.zone.id/php/fh.php?id=1
 凤凰中文,http://ccav.zone.id/php/fh.php?id=2
 凤凰香港,http://ccav.zone.id/php/fh.php?id=3
-凤凰资讯,http://31.43.191.125:8080/restream/restream/34641
 凤凰中文,http://156.238.224.170:7001/fhx.php?id=cn
 凤凰中文,http://jyb7928.host:8066/udp/239.1.1.126:8126/?fcc=10.56.17.68:8027&fcc-type=huawei
 凤凰资讯,http://jyb7928.host:8066/udp/239.1.1.127:8127
@@ -1733,6 +1732,7 @@ CGTN,http://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8
 CGTN,https://0472.org/hls/cgtn.m3u8
 CGTN,https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8
 CGTN,http://A/ku9/js/ysp.js?id=cgtn
+CGTN,http://bobohome.ignorelist.com:20247/migu?id=609017205
 CGTN,http://www.20260809.xyz:1234/609017205
 CGTN,http://mg.cttv.vip/609017205
 CGTN,http://w.yyjn.top:3000/609017205
@@ -1758,6 +1758,8 @@ CGTN,http://yulang132.cn:4022/rtp/239.94.2.164:5140
 东方财经,http://www.893224162.xyz:8188/rtp/239.94.1.59:5140$四川电信
 东方财经,video://https://www.yicai.com/tv/#dfcj
 
+CHC影迷电影,http://bobohome.ignorelist.com:20247/migu?id=952383261
+CHC动作电影,http://bobohome.ignorelist.com:20247/migu?id=644368714
 CHC影迷电影,http://A/ku9/js/migu.js?id=952383261
 CHC动作电影,http://A/ku9/js/migu.js?id=644368714
 CHC家庭影院,http://A/ku9/js/migu.js?id=644368373
@@ -1793,10 +1795,12 @@ CCTV女性时尚,http://120.76.248.139/live/bfgd/4200000176.m3u8
 CCTV女性时尚,webview://https://yangshipin.cn/tv/home?pid=600099650
 CCTV风云音乐,webview://https://www.yangshipin.cn/tv/home?pid=600099660
 CCTV风云剧场,webview://https://www.yangshipin.cn/tv/home?pid=60009965872
+快乐垂钓,http://bobohome.ignorelist.com:20247/migu?id=961930263
 快乐垂钓,http://w.yyjn.top:3000/961930263
 快乐垂钓,http://mg.cttv.vip/961930263
 快乐垂钓,http://w.yyjn.top:3000/961930263
 快乐垂钓,http://120.76.248.139/live/bfgd/4200000228.m3u8
+四海钓鱼,http://bobohome.ignorelist.com:20247/migu?id=637444975
 四海钓鱼,http://w.yyjn.top:3000/637444975
 四海钓鱼,http://zdxing.com:2222/637444975
 四海钓鱼,http://mg.cttv.vip/637444975
