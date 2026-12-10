@@ -5,6 +5,7 @@
 
 香港频道,#genre#
 香港卫视,http://webcast.hkstv.tv/livestream/mutfysrq/playlist.m3u8
+香港卫视,https://webcast.hkstv.tv/livestream/mutfysrq/playlist.m3u8?hls_ctx=i5p2u5a1
 香港卫视,https://webcast.hkstv.tv/livestream/mutfysrq/playlist.m3u8?hls_ctx=kldp6g8p
 香港卫视,https://webcast.hkstv.tv/livestream/mutfysrq/playlist.m3u8?hls_ctx=n2421g39
 香港卫视,https://hkstv.tv/webcast/livestream/mutfysrq/playlist.m3u8?hls_ctx=0038i366
@@ -2308,6 +2309,10 @@ http://tona7drc9.hn-bkt.clouddn.com/%E8%A5%BF%E7%8F%AD%E7%89%99-%E6%96%97%E7%89%
 想念你时天就下雨,https://pan.ezv.cc/v/452e0581ced2b3713e7affb0c1c94ac9
 想念你时天就下雨,https://gh-proxy.org/https://github.com/chqo/tv/raw/main/%E6%83%B3%E5%BF%B5%E4%BD%A0%E6%97%B6%E5%A4%A9%E5%B0%B1%E4%B8%8B%E9%9B%A8.mp4
 想念你时天就下雨,webview://https://haokan.baidu.com/v?vid=15583914474283702905
+闭上眼你还在身边,https://pan.ezv.cc/v/80a0c7e07deba719fbb181b43f1fbec1
+闭上眼你还在身边,https://lu0168.ccwu.cc/791/闭上眼你还在身边.mp4
+闭上眼你还在身边,https://gh-proxy.org/github.com/chqo/tv/raw/main/%E9%97%AD%E4%B8%8A%E7%9C%BC%E4%BD%A0%E8%BF%98%E5%9C%A8%E8%BA%AB%E8%BE%B9.mp4
+闭上眼你还在身边,webview://https://haokan.baidu.com/v?vid=12426857779999559779
 没人心疼我的伤,https://gh-proxy.org/github.com/chqo/tv/raw/main/%E6%B2%A1%E4%BA%BA%E5%BF%83%E7%96%BC%E6%88%91%E7%9A%84%E4%BC%A4-%E5%8A%B1%E6%98%8E.mp4
 淋雨的人,https://gh-proxy.org/https://raw.githubusercontent.com/chqo/tv/refs/heads/main/%E6%B7%8B%E9%9B%A8%E7%9A%84%E4%BA%BA.mp4#https://lu0168.ccwu.cc/791/淋雨的人.mp4
 山不语,https://pan.ezv.cc/v/42083ca8ce5451e6e44a37365547e4b7
