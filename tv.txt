@@ -118,7 +118,6 @@
 重庆频道,#genre#
 重庆卫视,http://A/ku9/js/migu.js?id=738910914
 重庆卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CHONGQING-HQ/G_CHONGQING-HQ.m3u8
-重庆卫视,http://www.rongrong.me:14022/rtp/233.18.204.100:5140$上海电信组播
 重庆卫视,http://ruiheng.hongruida.work:9901/tsfile/live/0142_1.m3u8?key=txiptv&playlive=0&authid=0
 重庆卫视,http://nas.minmiu.cn:18888/rtp/239.94.0.82:5140
 重庆卫视,http://204315.xyz:20204/rtp/233.18.204.100:5140
